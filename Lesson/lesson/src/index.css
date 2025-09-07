@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: rgb(143, 106, 106);
+}
+
+body {
+  /* display: flex; */
+  /* align-items: center; */
+  /* justify-content: center; */
+}
+
+.vrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  flex-wrap: wrap;
+  background-color: rgb(143, 106, 106);
+  justify-content: center;
+}
+
+img {
+  width: 100px;
+}
